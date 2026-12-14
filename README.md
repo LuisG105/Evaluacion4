@@ -10,3 +10,6 @@
   3. Desactivar `DEBUG = True` y restringir `ALLOWED_HOSTS` y `CORS_ALLOWED_ORIGINS` al desplegar en producción.
   
 * **Implementación realizada:** Se implementó la recomendación 1 en `evaluacion4/settings.py` (junto con `.env` y `.gitignore`). **Motivo:** Evita exponer el `SECRET_KEY` y las credenciales de MariaDB al subir el código al repositorio público/compartido de GitHub sin alterar los endpoints solicitados.
+
+#username: Admin
+#password: Luis1234
