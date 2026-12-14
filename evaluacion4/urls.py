@@ -20,6 +20,21 @@ from alumnos_app import views
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+
+
     path('login', views.login, name='login'),
     path('logout', views.logout, name='logout'),
+
+
+    path('alumno/crear', views.crear_alumno, name='crear_alumno'),
+    path('alumnos', views.listar_alumnos, name='listar_alumnos'),
+    path('alumno/<int:id>/asignaturas', views.asignaturas_de_alumno, name='asignaturas_de_alumno'),
+    path('alumno/modificar/<int:id>', views.modificar_alumno, name='modificar_alumno'),
+    path('alumno/eliminar/<int:id>', views.eliminar_alumno, name='eliminar_alumno'),
+
+
+    path('asignatura/crear', views.crear_asignatura, name='crear_asignatura'),
+    path('asignaturas', views.listar_asignaturas, name='listar_asignaturas'),
+    path('asignatura/modificar/<int:id>', views.modificar_asignatura, name='modificar_asignatura'),
+    path('asignatura/eliminar/<int:id>', views.eliminar_asignatura, name='eliminar_asignatura'),
 ]
